@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.center-container {
+    width: 960px;
+    height: 500px;
+    background: rgba(255,255,255,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.logo {
+    display: block;
+    margin: 0 auto 20px auto;
+    max-width: 220px;
+    filter: drop-shadow(0 0 10px #fff);
+}
+
+.projects {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.project-card {
+    background: rgba(255,255,255,0.85);
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    padding: 18px 16px 24px 16px;
+    width: 210px;
+    transition: box-shadow 0.3s, transform 0.3s;
+    cursor: grab;
+    position: relative;
+    z-index: 1;
+    border: 2px solid transparent;
+}
+
+.project-card:hover {
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    transform: translateY(-8px) scale(1.04);
+    border-color: #cfdef3;
+}
+
+.project-card.dragging {
+    opacity: 0.6;
+    border-color: #7faaff;
+    z-index: 10;
+}
+
+.image-container {
+    position: relative;
+    width: 170px;
+    height: 130px;
+    margin: 0 auto 10px auto;
+    overflow: visible;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+    border-radius: 12px;
+    perspective: 600px;
+}
+
+.main-img, .second-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 
+        opacity 0.7s cubic-bezier(.4,0,.2,1), 
+        transform 0.7s cubic-bezier(.4,0,.2,1), 
+        box-shadow 0.7s cubic-bezier(.4,0,.2,1);
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+    will-change: transform, box-shadow, opacity;
+}
+
+.image-container:hover .main-img {
+    opacity: 0;
+    transform: scale(1.12) rotateY(-12deg) translateY(-8px);
+    box-shadow: 0 12px 32px 0 rgba(80,120,255,0.18);
+}
+
+.image-container:hover .second-img {
+    opacity: 1;
+    transform: scale(1.10) rotateY(12deg) translateY(-8px);
+    box-shadow: 0 12px 32px 0 rgba(80,120,255,0.18);
+}
+
+.second-img {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.footer-contact {
+    width: 100vw;
+    background: linear-gradient(90deg, #cfdef3 0%, #e0eafc 100%);
+    padding: 22px 0 18px 0;
+    text-align: center;
+    font-size: 1.08rem;
+    color: #2a3a4d;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    border-top: 2px solid #cfdef3;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 100;
+    box-shadow: 0 -4px 24px rgba(0,0,0,0.10);
+}
+
+.footer-contact h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4e7bbf;
+}
+
+@media (max-width: 1000px) {
+    .center-container {
+        width: 98vw;
+        height: 98vh;
+    }
+    .projects {
+        gap: 10px;
+    }
+    .project-card {
+        width: 180px;
+        padding: 12px;
+    }
+    .image-container {
+        width: 140px;
+        height: 100px;
+    }
+    .footer-contact {
+        font-size: 0.95rem;
+        padding: 16px 0 12px 0;
+    }
+}

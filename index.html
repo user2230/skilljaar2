@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>LivingShapes Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <div class="center-container">
+        <header>
+            <img src="logo-livingshapes.png" alt="LivingShapes Logo" class="logo">
+        </header>
+        <main>
+            <section class="projects">
+                <div class="project-card" draggable="true" style="animation: fadeIn 0.7s;">
+                    <h2>The Hive</h2>
+                    <p>Madrid, Spain</p>
+                    <div class="image-container">
+                        <img src="thehive-outside.jpg" class="main-img" alt="The Hive buiten">
+                        <img src="thehive-inside.jpg" class="second-img" alt="The Hive binnen">
+                    </div>
+                </div>
+                <div class="project-card" draggable="true" style="animation: fadeIn 0.7s;">
+                    <h2>B'Fly</h2>
+                    <p>Tijuana, Mexico</p>
+                    <div class="image-container">
+                        <img src="bfly-outside.jpg" class="main-img" alt="B'Fly buiten">
+                        <img src="bfly-inside.jpg" class="second-img" alt="B'Fly binnen">
+                    </div>
+                </div>
+                <div class="project-card" draggable="true" style="animation: fadeIn 0.7s;">
+                    <h2>Bonsai</h2>
+                    <p>Kyoto, Japan</p>
+                    <div class="image-container">
+                        <img src="bonsai-outside.jpg" class="main-img" alt="Bonsai buiten">
+                        <img src="bonsai-inside.jpg" class="second-img" alt="Bonsai binnen">
+                    </div>
+                </div>
+                <div class="project-card" draggable="true" style="animation: fadeIn 0.7s;">
+                    <h2>L'Camou</h2>
+                    <p>Vancouver, Canada</p>
+                    <div class="image-container">
+                        <img src="lcamou-outside.jpg" class="main-img" alt="L'Camou buiten">
+                        <img src="lcamou-inside.jpg" class="second-img" alt="L'Camou binnen">
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer class="footer-contact">
+        <h3>Contact</h3>
+        <p>
+            info@livingshapes.com<br>
+            +31 6 12345678<br>
+            Amsterdam, Nederland
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
